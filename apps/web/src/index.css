@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-[#1E2433];
+  }
+
+  html,
+  body {
+    background-color: #0B0E14;
+    color: #E2E8F0;
+    overflow-x: hidden;
+  }
+
+  /* Custom subtle scrollbars for terminal feel */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0B0E14;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1E2433;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2A3347;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.terminal-panel {
+  background-color: #12161F;
+  border: 1px solid #1E2433;
+  border-radius: 0.75rem;
+}
+
+.terminal-input {
+  background-color: #0B0E14;
+  border: 1px solid #1E2433;
+  border-radius: 0.5rem;
+  color: #F1F5F9;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.terminal-input:focus {
+  outline: none;
+  border-color: #3B82F6;
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.3);
+}
+
+.terminal-input:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
